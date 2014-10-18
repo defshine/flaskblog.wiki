@@ -18,8 +18,58 @@ $ sudo apt-get install nginx
 $ sudo apt-get install gunicorn  
 $ sudo apt-get install supervisor  
 ```  
+Above software or python package,please use apt to install,don't user pip  
+  
+###Download project and install  
 
-Above software or python package,please use apt to install,don't user pip
+Clonelone code and setup  
+  
+```bash  
+$ mkdir www  
+$ cd www  
+$ git clone https://github.com/defshine/flaskblog.git  
+$ cd flaskblog  
+$ pip install -r requirements.txt     
+```  
 
-write more later
+###Database  
+Create schema named flaskblog in MySQL,edit the username and password in config.py  
+In flaskblog directory,run  
+  
+```bash   
+$ python manage.py create_db  
+$ python manage.py create_user -u admin -p 123456  
+```   
+
+###Setup server and add monitor  
+  
+```bash  
+$ sudo cp flaskblog.conf /etc/supervisor/conf.d/
+```  
+Copy supervisor config file:  
+  
+```bash
+$ sudo cp flaskblog.conf /etc/supervisor/conf.d/ 
+``` 
+
+Restart supervisor and start flaskblog:  
+
+```bash  
+$ sudo supervisorctl reload  
+$ sudo supervisorctl start flaskblog  
+```  
+Look status:  
+  
+```bash
+$ sudo supervisorctl status  
+```  
+
+Visit:    
+    
+Access on http://127.0.0.1:9000/    
+Admin on http://127.0.0.1:9000/admin 
+
+
+write more later  
+to add nginx  
  
