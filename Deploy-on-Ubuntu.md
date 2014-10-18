@@ -1,7 +1,8 @@
 Introduce how deploy this project on Ubuntu.
 ====  
 ##Attention  
-Deploy this project in my work directory(/home/xin/workspace/python/flaskblog),so you can chose another one,but edit all the config file for the change.   
+In this paper, I deploy this project in my work directory(/home/xin/workspace/python/flaskblog).  
+You can chose another directory,so you should edit all the config file for the change.     
 ##Env  
 1. System:Ubuntu 14.04  
 2. Web Server: Nginx  
