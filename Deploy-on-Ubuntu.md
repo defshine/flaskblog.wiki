@@ -7,9 +7,11 @@ Deploy this project in my work directory(/home/xin/workspace/python/flaskblog),s
 2. Web Server: Nginx  
 3. WSGI Server: Gunicorn  
 4. Database: MySQL  
-5. Monitor: Supervisor  
+5. Monitor: Supervisor
+  
+  
 ##Install  
-###Install software    
+###Install software      
 ```  
 $ sudo apt-get install python-pip  
 $ sudo apt-get install mysql-server  
