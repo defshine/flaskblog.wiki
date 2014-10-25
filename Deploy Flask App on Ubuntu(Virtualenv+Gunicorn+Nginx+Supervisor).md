@@ -67,8 +67,8 @@ $ sudo supervisorctl status
 ##Nginx   
 ###Config and restart  
 ```  
-$ sudo cp flask /etc/nginx/site-available/  
-$ cd ../site-enabled  
+$ sudo cp flaskblog /etc/nginx/site-available/  
+$ cd  /etc/nginx/site-enabled  
 $ sudo ln -s /etc/nginx/site-avalaible/flaskblog .  
 $ sudo service nginx reload  
 $ sudo service nginx restart  
