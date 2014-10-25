@@ -14,19 +14,18 @@ You can chose another directory,so you should edit all the config file for the c
 ##Install  
 ###Install software      
 ```  
-$ sudo apt-get install python-pip     
+$ sudo apt-get install python-pip   
+$ sudo pip install virtualenv       
 $ sudo apt-get install mysql-server   
 $ sudo apt-get install libmysqlclient-dev  
 $ sudo apt-get install nginx    
 $ sudo apt-get install supervisor   
-```  
-Above software ,please use apt to install  
+```   
 ###Download project and setup virtualenv  
 Clone the code 
 ```bash  
 $ git clone https://github.com/defshine/flaskblog.git  
-$ cd flaskblog  
-$ sudo pip install virtualenv     
+$ cd flaskblog      
 ```  
 setup venv and install python package  
 ```bash  
