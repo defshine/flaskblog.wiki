@@ -14,7 +14,8 @@ You can chose another directory,so you should edit all the config file for the c
 ##Install  
 ###Install software      
 ```  
-$ sudo apt-get install python-pip   
+$ sudo apt-get install python-pip  
+$ sudo apt-get install python-dev       
 $ sudo pip install virtualenv       
 $ sudo apt-get install mysql-server   
 $ sudo apt-get install libmysqlclient-dev  
