@@ -6,35 +6,45 @@ You can chose another directory,so you should edit all the config file for the c
 ##Env  
 1. System:Ubuntu 14.04  
 2. Web Server: Nginx  
-3. WSGI Server: Gunicorn  
-4. Database: MySQL  
-5. Monitor: Supervisor
-  
+3. Environment: Virtualenv  
+4. WSGI Server: Gunicorn  
+5. Database: MySQL  
+6. Monitor: Supervisor
   
 ##Install  
 ###Install software      
 ```  
-$ sudo apt-get install python-pip  
-$ sudo apt-get install mysql-server  
-$ sudo apt-get install python-mysqldb  
-$ sudo apt-get install nginx  
-$ sudo apt-get install gunicorn  
-$ sudo apt-get install supervisor  
+$ sudo apt-get install python-pip     
+$ sudo apt-get install mysql-server   
+$ sudo apt-get install libmysqlclient-dev  
+$ sudo apt-get install nginx    
+$ sudo apt-get install supervisor   
 ```  
-Above software or python package,please use apt to install,don't user pip  
-###Download project and install  
-Clone the code and setup   
+Above software ,please use apt to install  
+###Download project and setup virtualenv  
+Clone the code 
 ```bash  
 $ git clone https://github.com/defshine/flaskblog.git  
 $ cd flaskblog  
-$ pip install -r requirements.txt     
+$ sudo pip install virtualenv     
 ```  
+setup venv and install python package  
+```bash  
+$ virtualenv venv    
+$ source venv/bin/activate    
+(venv)$ pip install -r requirements.txt   
+```    
+exit venv  
+```bash  
+(venv)$ deactivate  
+```  
+   
 ###Database  
 Create schema named flaskblog in MySQL,edit the username and password in config.py  
 In flaskblog directory,run   
 ```bash   
-$ python manage.py create_db  
-$ python manage.py create_user -u admin -p 123456  
+(venv)$ python manage.py create_db  
+(venv)$ python manage.py create_user -u admin -p 123456  
 ```   
 ###Setup server and add monitor   
 Pay attention to all the port setting in each step 
