@@ -47,10 +47,7 @@ In flaskblog directory,run
 (venv)$ python manage.py create_user -u admin -p 123456  
 ```   
 ###Setup server and add monitor   
-Pay attention to all the port setting in each step 
-```bash  
-$ sudo cp flaskblog.conf /etc/supervisor/conf.d/
-```  
+Pay attention to all the port setting in each step   
 Copy supervisor config file:  
 ```bash
 $ sudo cp flaskblog.conf /etc/supervisor/conf.d/ 
